@@ -10,4 +10,4 @@ Run: `npm install`, then `npm run dev`.
 - `src/main.jsx`: entry point
 
 ## Challenges
-This was my first time using React, so I found it difficult at first. Understanding state, props and `children` were the hardest parts for me.
+It was my first time using React, so I struggled a bit at the start. Grasping the concepts of state, props, and `children` was the most challenging part for me, but it was an enjoyable experience.
